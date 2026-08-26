@@ -8,11 +8,18 @@ authors = [
 ]
 requires-python = ">=3.12"
 dependencies = [
-    "marimo>=0.23.15",
-    "matplotlib>=3.11.1",
     "numba>=0.66.0",
     "numpy>=2.4.6",
+]
+
+[project.optional-dependencies]
+notebooks = [
+    "marimo>=0.24.0",
+    "matplotlib>=3.11.1",
     "pillow>=12.3.0",
+    "pooch>=1.9.0",
+    "scikit-image>=0.26.0",
+    "scipy>=1.18.1",
 ]
 
 [build-system]
